@@ -1,0 +1,24 @@
+{
+  "description": "ILLUSTRATIVE objectives for the synthetic example only. These are not the official guidelines of any jurisdiction. Replace them with the objectives that apply to your water body and designated use.",
+  "objectives": {
+    "dissolved_oxygen_mg_L": {
+      "min": 5.0
+    },
+    "pH": {
+      "min": 7.0,
+      "max": 8.7
+    },
+    "turbidity_NTU": {
+      "max": 10.0
+    },
+    "nitrate_n_mg_L": {
+      "max": 1.0
+    },
+    "total_phosphorus_mg_L": {
+      "max": 0.1
+    },
+    "chlorophyll_a_ug_L": {
+      "max": 10.0
+    }
+  }
+}

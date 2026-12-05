@@ -1,0 +1,37 @@
+{
+  "description": "ILLUSTRATIVE synthetic scenario. All values, including the emission fraction and release rate, are assumptions chosen for demonstration.",
+  "years": 30,
+  "parameters": {
+    "accretion_cm_yr": 0.4,
+    "carbon_density_g_cm3": 0.03,
+    "initial_area_ha": 500.0,
+    "area_change_rate_per_yr": -0.01,
+    "stock_Mg_ha": 300.0,
+    "emission_fraction": 0.5,
+    "emission_rate_per_yr": 0.1
+  },
+  "uncertainty": {
+    "accretion_cm_yr": {
+      "dist": "normal",
+      "mean": 0.4,
+      "sd": 0.1,
+      "min": 0.0
+    },
+    "carbon_density_g_cm3": {
+      "dist": "lognormal",
+      "mean": 0.03,
+      "sd": 0.006
+    },
+    "area_change_rate_per_yr": {
+      "dist": "uniform",
+      "min": -0.02,
+      "max": 0.0
+    },
+    "emission_fraction": {
+      "dist": "triangular",
+      "min": 0.25,
+      "mode": 0.5,
+      "max": 0.75
+    }
+  }
+}

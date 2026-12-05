@@ -1,0 +1,9 @@
+point_id,site_id,vegetation_type,salinity_psu,elevation_msl_m,distance_to_channel_m,mud_fraction
+N01-P01,N01,mangrove,29.0,0.22,181.1,0.553
+N01-P02,N01,mangrove,24.4,0.59,187.3,0.853
+N02-P01,N02,salt_marsh,21.2,1.17,104.3,0.507
+N02-P02,N02,salt_marsh,23.9,0.36,15.1,0.92
+N03-P01,N03,seagrass,32.4,-1.62,3.8,0.74
+N03-P02,N03,seagrass,30.9,-1.13,133.7,0.662
+N04-P01,N04,mangrove,31.6,0.02,115.2,0.786
+N04-P02,N04,mangrove,25.5,0.68,93.6,0.587
