@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "bluecarbon-wq: screening tools for coastal blue carbon stocks, sequestration projection, soil-carbon prediction and the CCME Water Quality Index"
+type: software
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+authors:
+  - family-names: Islam
+    given-names: "Md. Rashedul"
+keywords:
+  - blue carbon
+  - mangrove
+  - salt marsh
+  - seagrass
+  - carbon stock
+  - carbon sequestration
+  - water quality index
+abstract: >-
+  A small Python toolkit for coastal blue carbon ecosystems: soil organic
+  carbon stocks from sediment core intervals, projection of soil carbon
+  accumulation with Monte Carlo uncertainty, a data-driven soil carbon
+  density predictor, and the CCME Water Quality Index. It is an independent
+  open toolkit on the same topics as the related publications listed under
+  references; it is not the code or data used in those publications.
+references:
+  - type: article
+    title: "Carbon sequestration in coastal ecosystems: A review of modeling techniques and applications"
+    authors:
+      - family-names: Jahan
+        given-names: F.
+      - family-names: Islam
+        given-names: M. R.
+    year: 2025
+    journal: "Available at SSRN 5139795"
+    volume: 1
+    issue: "01"
+    start: 41
+    end: 70
+  - type: article
+    title: "Modeling of an AI-Integrated Predictive Framework for Coastal Ecosystem Carbon Sequestration and Water Quality Assessment"
+    authors:
+      - family-names: Islam
+        given-names: M. R.
+    year: 2025
+    journal: "Review of Applied Science and Technology"
+    volume: 4
+    issue: "2"
+    start: 669
+    end: 696
